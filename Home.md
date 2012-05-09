@@ -1,1 +1,0 @@
-Welcome to the pure-python-otr wiki!
