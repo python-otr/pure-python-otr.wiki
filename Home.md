@@ -1,3 +1,3 @@
 FAQ
 ---
-* [Incoming messages sometimes contain HTML Tags! Why are they not being rendered correctly?](/afflux/pure-python-otr/wiki/Incoming-messages-sometimes-contain-HTML-Tags!-Why-are-they-not-being-rendered-correctly%3F)
+* Where is the documentation? See [issue #33](https://github.com/afflux/pure-python-otr/issues/33).
